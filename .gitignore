@@ -8,3 +8,6 @@ node_modules/
 edge.log
 rerr.log
 edgeprofile/
+
+# brainstorming visual-companion mockups (local only, never deploy)
+.superpowers/
