@@ -12,7 +12,8 @@ document.addEventListener("DOMContentLoaded", () => {
     { cat: "PLA Matte", colors: [
       ["Latte Brown", "#D3B7A7"], ["Desert Tan", "#E8DBB7"], ["Lilac Purple", "#AE96D4"],
       ["Sakura Pink", "#E8AFCF"], ["Mandarin Orange", "#F99963"], ["Dark Red", "#BB3D43"],
-      ["Dark Brown", "#7D6556"], ["Dark Green", "#68724D"],
+      ["Dark Brown", "#7D6556"], ["Dark Green", "#68724D"], ["Grass Green", "#61C680"],
+      ["Dark Blue", "#042F56"],
     ]},
     { cat: "ABS", colors: [
       ["Tangerine Yellow", "#FFC72C"], ["Azure", "#489FDF"], ["White", "#FFFFFF"], ["Silver", "#87909A"],
